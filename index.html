@@ -1,1050 +1,492 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CO">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ToyTsuky — Coleccionismo Pokémon a Nivel Élite</title>
-  <meta name="description" content="ToyTsuky: Tienda premium de Pokémon TCG en Colombia. Productos exclusivos, cartas graduadas PSA, Elite Trainer Boxes y más para coleccionistas e inversionistas." />
-  <meta name="keywords" content="Pokemon TCG, cartas pokemon, coleccionismo, PSA, Colombia, tienda, ToyTsuky" />
+
+  <!-- === PRIMARY META === -->
+  <title>ToyTsuky — Tienda Pokémon TCG Premium en Colombia | Cartas, Booster Boxes y PSA</title>
+  <meta name="description" content="ToyTsuky es la tienda premium de Pokémon TCG en Colombia. Compra Booster Boxes, Elite Trainer Boxes, cartas graduadas PSA y colecciones exclusivas. Envíos a todo Colombia. Autenticidad garantizada." />
+  <meta name="keywords" content="Pokemon TCG Colombia, comprar cartas Pokemon, booster box, elite trainer box, cartas graduadas PSA, Pokemon Colombia, tienda Pokemon, ToyTsuky, TCG coleccionismo, cartas Pokemon originales" />
   <meta name="author" content="ToyTsuky" />
   <meta name="theme-color" content="#000000" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="revisit-after" content="7 days" />
+  <meta name="language" content="Spanish" />
+  <meta name="geo.region" content="CO" />
+  <meta name="geo.placename" content="Colombia" />
 
+  <!-- === CANONICAL === -->
+  <link rel="canonical" href="https://toytsuky.github.io/com/" />
+
+  <!-- === HREFLANG === -->
+  <link rel="alternate" href="https://toytsuky.github.io/com/" hreflang="es-CO" />
+  <link rel="alternate" href="https://toytsuky.github.io/com/" hreflang="x-default" />
+
+  <!-- === OPEN GRAPH (Facebook, LinkedIn, WhatsApp) === -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ToyTsuky — Tienda Pokémon TCG Premium en Colombia" />
+  <meta property="og:description" content="Compra Booster Boxes, Elite Trainer Boxes, cartas graduadas PSA y colecciones exclusivas Pokémon TCG. Envíos a toda Colombia. Autenticidad garantizada." />
+  <meta property="og:url" content="https://toytsuky.github.io/com/" />
+  <meta property="og:site_name" content="ToyTsuky" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:image" content="https://toytsuky.github.io/com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ToyTsuky - Tienda Pokémon TCG Premium" />
+
+  <!-- === TWITTER CARDS === -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ToyTsuky — Tienda Pokémon TCG Premium en Colombia" />
+  <meta name="twitter:description" content="Compra Booster Boxes, Elite Trainer Boxes, cartas graduadas PSA y colecciones exclusivas Pokémon TCG. Envíos a toda Colombia." />
+  <meta name="twitter:image" content="https://toytsuky.github.io/com/og-image.jpg" />
+
+  <!-- === PRELOADS & FONTS === -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- === JSON-LD STRUCTURED DATA (GEO + SEO) === -->
+
+  <!-- Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "@id": "https://toytsuky.github.io/com/#store",
+    "name": "ToyTsuky",
+    "alternateName": "ToyTsuky Colombia",
+    "description": "Tienda premium de Pokémon TCG en Colombia. Especialistas en cartas coleccionables, Booster Boxes, Elite Trainer Boxes, cartas graduadas PSA y productos exclusivos para coleccionistas e inversionistas.",
+    "url": "https://toytsuky.github.io/com/",
+    "telephone": "+57-XXX-XXX-XXXX",
+    "email": "contacto@toytsuky.com",
+    "logo": "https://toytsuky.github.io/com/og-image.jpg",
+    "image": "https://toytsuky.github.io/com/og-image.jpg",
+    "priceRange": "$COP 50.000 - $COP 5.200.000",
+    "currenciesAccepted": "COP",
+    "paymentAccepted": ["PSE", "Nequi", "Bancolombia", "Tarjeta de crédito", "Efecty"],
+    "areaServed": {
+      "@type": "Country",
+      "name": "Colombia"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "CO"
+    },
+    "sameAs": [
+      "https://www.instagram.com/toytsuky",
+      "https://www.tiktok.com/@toytsuky",
+      "https://wa.me/57XXXXXXXXX"
+    ],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  }
+  </script>
+
+  <!-- WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://toytsuky.github.io/com/#website",
+    "url": "https://toytsuky.github.io/com/",
+    "name": "ToyTsuky",
+    "description": "Tienda premium de Pokémon TCG en Colombia",
+    "inLanguage": "es-CO",
+    "publisher": { "@id": "https://toytsuky.github.io/com/#store" }
+  }
+  </script>
+
+  <!-- Products (structured data for SEO carousel) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Product",
+          "name": "Scarlet & Violet — Booster Box",
+          "description": "Booster Box sellada de Pokemon TCG Scarlet & Violet. 36 sobres por caja.",
+          "category": "Booster Box",
+          "offers": {
+            "@type": "Offer",
+            "price": "429000",
+            "priceCurrency": "COP",
+            "availability": "https://schema.org/InStock",
+            "url": "https://toytsuky.github.io/com/"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Product",
+          "name": "Paldean Fates — Elite Trainer Box",
+          "description": "Elite Trainer Box de Pokemon TCG Paldean Fates. Incluye 9 sobres, dados, marcadores y carta promocional.",
+          "category": "Elite Trainer Box",
+          "offers": {
+            "@type": "Offer",
+            "price": "215000",
+            "priceCurrency": "COP",
+            "availability": "https://schema.org/InStock",
+            "url": "https://toytsuky.github.io/com/"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Product",
+          "name": "Charizard VMAX — PSA 10",
+          "description": "Carta Charizard VMAX calificada PSA 10. Grado Gem Mint perfecto para coleccionistas e inversionistas.",
+          "category": "Carta Graduada",
+          "offers": {
+            "@type": "Offer",
+            "price": "1890000",
+            "priceCurrency": "COP",
+            "availability": "https://schema.org/InStock",
+            "url": "https://toytsuky.github.io/com/"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Product",
+          "name": "151 Ultra Premium Collection",
+          "description": "Colección especial Pokemon TCG 151 Ultra Premium. Incluye cartas exclusivas y accesorios de lujo.",
+          "category": "Colección Especial",
+          "offers": {
+            "@type": "Offer",
+            "price": "675000",
+            "priceCurrency": "COP",
+            "availability": "https://schema.org/InStock",
+            "url": "https://toytsuky.github.io/com/"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Product",
+          "name": "Evolving Skies — Booster Box",
+          "description": "Booster Box de Pokemon TCG Evolving Skies. Serie altamente cotizada con el Moonbreon Umbreon VMAX.",
+          "category": "Booster Box",
+          "offers": {
+            "@type": "Offer",
+            "price": "2150000",
+            "priceCurrency": "COP",
+            "availability": "https://schema.org/LimitedAvailability",
+            "url": "https://toytsuky.github.io/com/"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Product",
+          "name": "Moonbreon Umbreon VMAX — PSA 10",
+          "description": "Umbreon VMAX (Moonbreon) calificado PSA 10. Una de las cartas más buscadas del Pokemon TCG moderno.",
+          "category": "Carta Graduada",
+          "offers": {
+            "@type": "Offer",
+            "price": "5200000",
+            "priceCurrency": "COP",
+            "availability": "https://schema.org/LimitedAvailability",
+            "url": "https://toytsuky.github.io/com/"
+          }
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- FAQ Structured Data (for GEO / AI assistants) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿ToyTsuky envía a toda Colombia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, realizamos envíos a todo el territorio colombiano con empaque profesional, seguro y seguimiento en tiempo real."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo verifican la autenticidad de las cartas Pokémon?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Trabajamos con distribuidores certificados y casas de calificación internacionales como PSA. Cada producto es verificado antes de ser enviado."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué métodos de pago aceptan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Aceptamos pagos vía Wompi, Nequi, Bancolombia, PSE, tarjetas de crédito y Efecty."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Venden cartas Pokémon graduadas PSA en Colombia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, tenemos un catálogo exclusivo de cartas graduadas PSA 10 y PSA 9, incluyendo Charizard VMAX, Moonbreon Umbreon VMAX y más."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuánto tiempo tardan los envíos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Los envíos a ciudades principales tardan 1-3 días hábiles. A municipios y zonas rurales puede tomar 3-7 días hábiles."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Breadcrumb -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://toytsuky.github.io/com/" },
+      { "@type": "ListItem", "position": 2, "name": "Productos", "item": "https://toytsuky.github.io/com/#productos" },
+      { "@type": "ListItem", "position": 3, "name": "Contacto", "item": "https://toytsuky.github.io/com/#contacto" }
+    ]
+  }
+  </script>
 
   <style>
     /* ============================================================
        RESET & BASE
        ============================================================ */
-    *, *::before, *::after {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    html {
-      scroll-behavior: smooth;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: #000000;
-      color: #ffffff;
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-    img {
-      display: block;
-      max-width: 100%;
-    }
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-    button {
-      font-family: inherit;
-      cursor: pointer;
-      border: none;
-      background: none;
-      color: inherit;
-    }
-    ul { list-style: none; }
-
-    ::selection {
-      background: rgba(212, 175, 55, 0.3);
-      color: #ffffff;
-    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box }
+    html { scroll-behavior:smooth; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale }
+    body { font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; background-color:#000; color:#fff; line-height:1.6; overflow-x:hidden }
+    img { display:block; max-width:100%; height:auto }
+    a { text-decoration:none; color:inherit }
+    button { font-family:inherit; cursor:pointer; border:none; background:none; color:inherit }
+    ul { list-style:none }
+    ::selection { background:rgba(212,175,55,0.3); color:#fff }
 
     /* ============================================================
-       SCROLL REVEAL (animación base)
+       SCROLL REVEAL
        ============================================================ */
-    .reveal {
-      opacity: 0;
-      transform: translateY(40px);
-      transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-                  transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .reveal { opacity:0; transform:translateY(40px); transition:opacity 0.8s cubic-bezier(.25,.46,.45,.94), transform 0.8s cubic-bezier(.25,.46,.45,.94) }
+    .reveal.visible { opacity:1; transform:translateY(0) }
 
     /* ============================================================
        NAVBAR
        ============================================================ */
-    .navbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 1000;
-      padding: 1rem 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: rgba(0, 0, 0, 0.75);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .navbar.scrolled {
-      background: rgba(0, 0, 0, 0.92);
-      padding: 0.7rem 2rem;
-    }
-    .nav-logo {
-      font-size: 1.3rem;
-      font-weight: 600;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: #ffffff;
-    }
-    .nav-logo span {
-      color: #d4af37;
-    }
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-    }
-    .nav-links a {
-      font-size: 0.85rem;
-      font-weight: 400;
-      letter-spacing: 1.5px;
-      color: #a0a0a0;
-      text-transform: uppercase;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      position: relative;
-    }
-    .nav-links a::after {
-      content: '';
-      position: absolute;
-      bottom: -4px;
-      left: 0;
-      width: 0;
-      height: 1px;
-      background: #d4af37;
-      transition: width 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .nav-links a:hover {
-      color: #ffffff;
-    }
-    .nav-links a:hover::after {
-      width: 100%;
-    }
-    .cart-btn {
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      background: rgba(255, 255, 255, 0.04);
-    }
-    .cart-btn:hover {
-      background: rgba(212, 175, 55, 0.1);
-    }
-    .cart-btn svg {
-      width: 20px;
-      height: 20px;
-      stroke: #ffffff;
-      fill: none;
-      stroke-width: 1.5;
-    }
-    .cart-count {
-      position: absolute;
-      top: -4px;
-      right: -4px;
-      width: 18px;
-      height: 18px;
-      background: #d4af37;
-      color: #000000;
-      font-size: 0.65rem;
-      font-weight: 700;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: transform 0.3s ease;
-    }
-    .cart-count.pop {
-      transform: scale(1.3);
-    }
-
-    /* Mobile menu toggle */
-    .menu-toggle {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      padding: 4px;
-    }
-    .menu-toggle span {
-      display: block;
-      width: 24px;
-      height: 1.5px;
-      background: #ffffff;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .menu-toggle.active span:nth-child(1) {
-      transform: rotate(45deg) translate(4px, 5px);
-    }
-    .menu-toggle.active span:nth-child(2) {
-      opacity: 0;
-    }
-    .menu-toggle.active span:nth-child(3) {
-      transform: rotate(-45deg) translate(4px, -5px);
-    }
+    .navbar { position:fixed; top:0; left:0; right:0; z-index:1000; padding:1rem 2rem; display:flex; align-items:center; justify-content:space-between; background:rgba(0,0,0,.75); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-bottom:1px solid rgba(255,255,255,.04); transition:all .4s cubic-bezier(.25,.46,.45,.94) }
+    .navbar.scrolled { background:rgba(0,0,0,.92); padding:.7rem 2rem }
+    .nav-logo { font-size:1.3rem; font-weight:600; letter-spacing:3px; text-transform:uppercase; color:#fff }
+    .nav-logo span { color:#d4af37 }
+    .nav-links { display:flex; align-items:center; gap:2rem }
+    .nav-links a { font-size:.85rem; font-weight:400; letter-spacing:1.5px; color:#a0a0a0; text-transform:uppercase; transition:all .4s cubic-bezier(.25,.46,.45,.94); position:relative }
+    .nav-links a::after { content:''; position:absolute; bottom:-4px; left:0; width:0; height:1px; background:#d4af37; transition:width .4s cubic-bezier(.25,.46,.45,.94) }
+    .nav-links a:hover { color:#fff }
+    .nav-links a:hover::after { width:100% }
+    .cart-btn { position:relative; display:flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:50%; transition:all .4s cubic-bezier(.25,.46,.45,.94); background:rgba(255,255,255,.04) }
+    .cart-btn:hover { background:rgba(212,175,55,.1) }
+    .cart-btn svg { width:20px; height:20px; stroke:#fff; fill:none; stroke-width:1.5 }
+    .cart-count { position:absolute; top:-4px; right:-4px; width:18px; height:18px; background:#d4af37; color:#000; font-size:.65rem; font-weight:700; border-radius:50%; display:flex; align-items:center; justify-content:center; transition:transform .3s ease }
+    .cart-count.pop { transform:scale(1.3) }
+    .menu-toggle { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:4px }
+    .menu-toggle span { display:block; width:24px; height:1.5px; background:#fff; transition:all .4s cubic-bezier(.25,.46,.45,.94) }
+    .menu-toggle.active span:nth-child(1) { transform:rotate(45deg) translate(4px,5px) }
+    .menu-toggle.active span:nth-child(2) { opacity:0 }
+    .menu-toggle.active span:nth-child(3) { transform:rotate(-45deg) translate(4px,-5px) }
 
     /* ============================================================
        HERO
        ============================================================ */
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 8rem 2rem 4rem;
-      background: #000000;
-      position: relative;
-      overflow: hidden;
-    }
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: -50%;
-      left: -50%;
-      width: 200%;
-      height: 200%;
-      background: radial-gradient(ellipse at 30% 50%, rgba(212,175,55,0.03) 0%, transparent 60%),
-                  radial-gradient(ellipse at 70% 50%, rgba(255,255,255,0.02) 0%, transparent 60%);
-      pointer-events: none;
-    }
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      max-width: 800px;
-    }
-    .hero-badge {
-      display: inline-block;
-      font-size: 0.7rem;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      color: #a0a0a0;
-      border: 1px solid rgba(255,255,255,0.08);
-      padding: 0.5rem 1.2rem;
-      margin-bottom: 2rem;
-      font-weight: 400;
-    }
-    .hero-title {
-      font-size: clamp(2.2rem, 6vw, 4.5rem);
-      font-weight: 300;
-      letter-spacing: -1px;
-      line-height: 1.1;
-      margin-bottom: 1.5rem;
-    }
-    .hero-title strong {
-      font-weight: 600;
-      color: #ffffff;
-    }
-    .hero-title .accent {
-      color: #d4af37;
-      font-weight: 400;
-    }
-    .hero-sub {
-      font-size: clamp(0.95rem, 1.5vw, 1.15rem);
-      color: #a0a0a0;
-      font-weight: 300;
-      letter-spacing: 0.5px;
-      max-width: 600px;
-      margin: 0 auto 2.5rem;
-      line-height: 1.8;
-    }
-    .hero-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.8rem;
-      padding: 1rem 2.5rem;
-      background: transparent;
-      border: 1px solid #d4af37;
-      color: #d4af37;
-      font-size: 0.85rem;
-      font-weight: 500;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .hero-cta:hover {
-      background: #d4af37;
-      color: #000000;
-    }
-    .hero-cta svg {
-      width: 16px;
-      height: 16px;
-      transition: transform 0.4s ease;
-    }
-    .hero-cta:hover svg {
-      transform: translateX(4px);
-    }
-
-    /* Scroll indicator */
-    .scroll-indicator {
-      position: absolute;
-      bottom: 2rem;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.5rem;
-      color: #a0a0a0;
-      font-size: 0.6rem;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      animation: floatDown 2s ease-in-out infinite;
-    }
-    .scroll-indicator .line {
-      width: 1px;
-      height: 40px;
-      background: linear-gradient(to bottom, #a0a0a0, transparent);
-    }
-    @keyframes floatDown {
-      0%, 100% { transform: translateX(-50%) translateY(0); }
-      50% { transform: translateX(-50%) translateY(6px); }
-    }
+    .hero { min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:8rem 2rem 4rem; background:#000; position:relative; overflow:hidden }
+    .hero::before { content:''; position:absolute; top:-50%; left:-50%; width:200%; height:200%; background:radial-gradient(ellipse at 30% 50%, rgba(212,175,55,.03) 0%, transparent 60%), radial-gradient(ellipse at 70% 50%, rgba(255,255,255,.02) 0%, transparent 60%); pointer-events:none }
+    .hero-content { position:relative; z-index:1; max-width:800px }
+    .hero-badge { display:inline-block; font-size:.7rem; letter-spacing:4px; text-transform:uppercase; color:#a0a0a0; border:1px solid rgba(255,255,255,.08); padding:.5rem 1.2rem; margin-bottom:2rem; font-weight:400 }
+    .hero-title { font-size:clamp(2.2rem,6vw,4.5rem); font-weight:300; letter-spacing:-1px; line-height:1.1; margin-bottom:1.5rem }
+    .hero-title strong { font-weight:600; color:#fff }
+    .hero-title .accent { color:#d4af37; font-weight:400 }
+    .hero-sub { font-size:clamp(.95rem,1.5vw,1.15rem); color:#a0a0a0; font-weight:300; letter-spacing:.5px; max-width:600px; margin:0 auto 2.5rem; line-height:1.8 }
+    .hero-cta { display:inline-flex; align-items:center; gap:.8rem; padding:1rem 2.5rem; background:transparent; border:1px solid #d4af37; color:#d4af37; font-size:.85rem; font-weight:500; letter-spacing:3px; text-transform:uppercase; transition:all .4s cubic-bezier(.25,.46,.45,.94) }
+    .hero-cta:hover { background:#d4af37; color:#000 }
+    .hero-cta svg { width:16px; height:16px; transition:transform .4s ease }
+    .hero-cta:hover svg { transform:translateX(4px) }
+    .scroll-indicator { position:absolute; bottom:2rem; left:50%; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:.5rem; color:#a0a0a0; font-size:.6rem; letter-spacing:2px; text-transform:uppercase; animation:floatDown 2s ease-in-out infinite }
+    .scroll-indicator .line { width:1px; height:40px; background:linear-gradient(to bottom,#a0a0a0,transparent) }
+    @keyframes floatDown { 0%,100% { transform:translateX(-50%) translateY(0) } 50% { transform:translateX(-50%) translateY(6px) } }
 
     /* ============================================================
        SECTION GENERIC
        ============================================================ */
-    .section {
-      padding: 6rem 2rem;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    .section-label {
-      font-size: 0.7rem;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      color: #d4af37;
-      margin-bottom: 0.8rem;
-      font-weight: 500;
-    }
-    .section-title {
-      font-size: clamp(1.8rem, 4vw, 2.8rem);
-      font-weight: 300;
-      letter-spacing: -0.5px;
-      margin-bottom: 1rem;
-      color: #ffffff;
-    }
-    .section-desc {
-      color: #a0a0a0;
-      font-weight: 300;
-      font-size: 1rem;
-      max-width: 600px;
-      line-height: 1.8;
-    }
+    .section { padding:6rem 2rem; max-width:1200px; margin:0 auto }
+    .section-label { font-size:.7rem; letter-spacing:4px; text-transform:uppercase; color:#d4af37; margin-bottom:.8rem; font-weight:500 }
+    .section-title { font-size:clamp(1.8rem,4vw,2.8rem); font-weight:300; letter-spacing:-.5px; margin-bottom:1rem; color:#fff }
+    .section-desc { color:#a0a0a0; font-weight:300; font-size:1rem; max-width:600px; line-height:1.8 }
 
     /* ============================================================
-       FEATURED / CURATORIAL INTRO
+       CURATORIAL
        ============================================================ */
-    .curatorial {
-      background: #0d0d0d;
-    }
-    .curatorial-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: center;
-    }
-    .curatorial-visual {
-      width: 100%;
-      aspect-ratio: 3 / 4;
-      background: linear-gradient(145deg, #1a1a1a, #0d0d0d);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,0.04);
-      position: relative;
-      overflow: hidden;
-    }
-    .curatorial-visual::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(135deg, rgba(212,175,55,0.05) 0%, transparent 50%, rgba(255,255,255,0.03) 100%);
-    }
-    .curatorial-visual span {
-      font-size: 4rem;
-      font-weight: 100;
-      color: rgba(255,255,255,0.06);
-      letter-spacing: 8px;
-      text-transform: uppercase;
-      z-index: 1;
-    }
+    .curatorial { background:#0d0d0d }
+    .curatorial-grid { display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center }
+    .curatorial-visual { width:100%; aspect-ratio:3/4; background:linear-gradient(145deg,#1a1a1a,#0d0d0d); display:flex; align-items:center; justify-content:center; border:1px solid rgba(255,255,255,.04); position:relative; overflow:hidden }
+    .curatorial-visual::after { content:''; position:absolute; inset:0; background:linear-gradient(135deg,rgba(212,175,55,.05) 0%,transparent 50%,rgba(255,255,255,.03) 100%) }
+    .curatorial-visual span { font-size:4rem; font-weight:100; color:rgba(255,255,255,.06); letter-spacing:8px; text-transform:uppercase; z-index:1 }
 
     /* ============================================================
        PRODUCT CAROUSEL
        ============================================================ */
-    .carousel-section {
-      background: #000000;
-      padding: 6rem 0;
-    }
-    .carousel-header {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      padding: 0 2rem 3rem;
-      max-width: 1200px;
-      margin: 0 auto;
-      width: 100%;
-    }
-    .carousel-nav {
-      display: flex;
-      gap: 0.8rem;
-    }
-    .carousel-arrow {
-      width: 44px;
-      height: 44px;
-      border: 1px solid rgba(255,255,255,0.1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      background: transparent;
-    }
-    .carousel-arrow:hover {
-      border-color: #d4af37;
-      background: rgba(212,175,55,0.08);
-    }
-    .carousel-arrow svg {
-      width: 16px;
-      height: 16px;
-      stroke: #ffffff;
-      fill: none;
-      stroke-width: 2;
-    }
-    .carousel-arrow:disabled {
-      opacity: 0.2;
-      cursor: default;
-    }
-    .carousel-arrow:disabled:hover {
-      border-color: rgba(255,255,255,0.1);
-      background: transparent;
-    }
-
-    .carousel-wrapper {
-      overflow: hidden;
-      padding: 0 2rem;
-    }
-    .carousel-track {
-      display: flex;
-      gap: 1.5rem;
-      transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      will-change: transform;
-    }
+    .carousel-section { background:#000; padding:6rem 0 }
+    .carousel-header { display:flex; align-items:flex-end; justify-content:space-between; padding:0 2rem 3rem; max-width:1200px; margin:0 auto; width:100% }
+    .carousel-nav { display:flex; gap:.8rem }
+    .carousel-arrow { width:44px; height:44px; border:1px solid rgba(255,255,255,.1); display:flex; align-items:center; justify-content:center; transition:all .4s cubic-bezier(.25,.46,.45,.94); background:transparent }
+    .carousel-arrow:hover { border-color:#d4af37; background:rgba(212,175,55,.08) }
+    .carousel-arrow svg { width:16px; height:16px; stroke:#fff; fill:none; stroke-width:2 }
+    .carousel-arrow:disabled { opacity:.2; cursor:default }
+    .carousel-arrow:disabled:hover { border-color:rgba(255,255,255,.1); background:transparent }
+    .carousel-wrapper { overflow:hidden; padding:0 2rem }
+    .carousel-track { display:flex; gap:1.5rem; transition:transform .6s cubic-bezier(.25,.46,.45,.94); will-change:transform }
 
     /* Product Card */
-    .product-card {
-      min-width: 300px;
-      max-width: 300px;
-      background: #1a1a1a;
-      border: 1px solid rgba(255,255,255,0.04);
-      overflow: hidden;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      position: relative;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-    .product-card:hover {
-      transform: scale(1.02);
-      box-shadow: 0 20px 60px rgba(212, 175, 55, 0.08);
-      border-color: rgba(212, 175, 55, 0.15);
-    }
+    .product-card { min-width:300px; max-width:300px; background:#1a1a1a; border:1px solid rgba(255,255,255,.06); perspective:1000px; position:relative; cursor:pointer; flex-shrink:0; box-shadow:0 10px 40px rgba(0,0,0,.4); transition:border-color .5s ease }
+    .product-card:hover { border-color:rgba(212,175,55,.2) }
+    .product-card-inner { transform-style:preserve-3d; will-change:transform }
+    .product-card-image { width:100%; aspect-ratio:1; background:#121212; display:flex; align-items:center; justify-content:center; overflow:hidden; position:relative; transform:translateZ(0) }
+    .product-card-image .placeholder { font-size:3rem; font-weight:100; color:rgba(255,255,255,.05); letter-spacing:6px; text-transform:uppercase; position:relative; z-index:1 }
+    .product-card-image img { width:100%; height:100%; object-fit:cover; transition:transform .6s ease; position:relative; z-index:1 }
+    .product-card:hover .product-card-image img { transform:scale(1.05) }
+    .product-card-body { padding:1.5rem; position:relative; z-index:1; background:#1a1a1a }
+    .product-card-category { font-size:.6rem; letter-spacing:2px; text-transform:uppercase; color:#d4af37; margin-bottom:.4rem; font-weight:500 }
+    .product-card-name { font-size:1rem; font-weight:500; color:#fff; margin-bottom:.5rem; letter-spacing:.3px }
+    .product-card-price { font-size:1.1rem; font-weight:600; color:#fff; margin-bottom:1.2rem; letter-spacing:.5px }
+    .product-card-price .cop { font-size:.75rem; font-weight:400; color:#a0a0a0; letter-spacing:1px }
+    .product-card-btn { width:100%; padding:.9rem 1rem; background:transparent; border:1px solid #d4af37; color:#d4af37; font-size:.75rem; font-weight:500; letter-spacing:2.5px; text-transform:uppercase; transition:all .4s cubic-bezier(.25,.46,.45,.94); display:flex; align-items:center; justify-content:center; gap:.6rem }
+    .product-card-btn:hover { background:#d4af37; color:#000 }
+    .product-card-btn.added { background:#d4af37; color:#000; pointer-events:none }
 
-    /* Foil / Holographic shine effect */
-    .product-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: -100%;
-      width: 60%;
-      height: 100%;
-      background: linear-gradient(
-        105deg,
-        transparent 30%,
-        rgba(255, 255, 255, 0.04) 45%,
-        rgba(212, 175, 55, 0.06) 50%,
-        rgba(255, 255, 255, 0.04) 55%,
-        transparent 70%
-      );
-      transition: left 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      z-index: 2;
-      pointer-events: none;
-    }
-    .product-card:hover::before {
-      left: 150%;
-    }
+    /* Spotlight overlay */
+    .card-spotlight { position:absolute; inset:0; z-index:4; pointer-events:none; opacity:0; border-radius:inherit }
 
-    .product-card-image {
-      width: 100%;
-      aspect-ratio: 1;
-      background: #121212;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      position: relative;
-    }
-    .product-card-image .placeholder {
-      font-size: 3rem;
-      font-weight: 100;
-      color: rgba(255,255,255,0.05);
-      letter-spacing: 6px;
-      text-transform: uppercase;
-    }
-    .product-card-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s ease;
-    }
-    .product-card:hover .product-card-image img {
-      transform: scale(1.05);
-    }
+    /* Holographic overlay */
+    .card-holographic { position:absolute; inset:0; z-index:2; pointer-events:none; opacity:0; background:repeating-linear-gradient(45deg,rgba(0,255,255,.04) 0%,rgba(100,0,255,.04) 15%,rgba(255,0,255,.04) 30%,rgba(0,100,255,.04) 45%,rgba(0,255,255,.04) 60%); background-size:300% 300%; mix-blend-mode:overlay; border-radius:inherit }
 
-    .product-card-body {
-      padding: 1.5rem;
+    /* Shine sweep overlay */
+    .card-shine { position:absolute; inset:0; z-index:5; pointer-events:none; opacity:0; background:linear-gradient(180deg,transparent 0%,rgba(255,255,255,.02) 25%,rgba(255,255,255,.15) 38%,rgba(120,255,255,.08) 42%,rgba(255,255,255,.25) 48%,rgba(212,175,55,.06) 50%,rgba(255,255,255,.15) 52%,rgba(120,255,255,.08) 58%,rgba(255,255,255,.02) 75%,transparent 100%); filter:blur(8px); mix-blend-mode:screen; transform:translateY(100%) scaleY(.3); border-radius:inherit; will-change:transform,opacity }
+    .card-shine.active { animation:shineSweep .9s cubic-bezier(.25,.46,.45,.94) forwards }
+
+    /* Energy wave overlay */
+    .card-energy { position:absolute; inset:0; z-index:6; pointer-events:none; opacity:0; border-radius:inherit; transform-origin:var(--ewx,50%) var(--ewy,50%); will-change:transform,opacity }
+    .card-energy.active { animation:energyWave .7s ease-out forwards }
+
+    @keyframes shineSweep {
+      0% { transform:translateY(100%) scaleY(.3); opacity:0 }
+      8% { opacity:1 }
+      50% { transform:translateY(0%) scaleY(1); opacity:.8 }
+      92% { opacity:.4 }
+      100% { transform:translateY(-100%) scaleY(.3); opacity:0 }
     }
-    .product-card-category {
-      font-size: 0.6rem;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: #d4af37;
-      margin-bottom: 0.4rem;
-      font-weight: 500;
-    }
-    .product-card-name {
-      font-size: 1rem;
-      font-weight: 500;
-      color: #ffffff;
-      margin-bottom: 0.5rem;
-      letter-spacing: 0.3px;
-    }
-    .product-card-price {
-      font-size: 1.1rem;
-      font-weight: 600;
-      color: #ffffff;
-      margin-bottom: 1.2rem;
-      letter-spacing: 0.5px;
-    }
-    .product-card-price .cop {
-      font-size: 0.75rem;
-      font-weight: 400;
-      color: #a0a0a0;
-      letter-spacing: 1px;
-    }
-    .product-card-btn {
-      width: 100%;
-      padding: 0.9rem 1rem;
-      background: transparent;
-      border: 1px solid #d4af37;
-      color: #d4af37;
-      font-size: 0.75rem;
-      font-weight: 500;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.6rem;
-    }
-    .product-card-btn:hover {
-      background: #d4af37;
-      color: #000000;
-    }
-    .product-card-btn.added {
-      background: #d4af37;
-      color: #000000;
-      pointer-events: none;
+    @keyframes energyWave {
+      0% { transform:scale(.1); opacity:.9 }
+      40% { opacity:.5 }
+      100% { transform:scale(3); opacity:0 }
     }
 
     /* ============================================================
-       WHY TOYTSUKY (Features)
+       FEATURES
        ============================================================ */
-    .features {
-      background: #0d0d0d;
-    }
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2.5rem;
-      margin-top: 3rem;
-    }
-    .feature-item {
-      text-align: center;
-      padding: 2.5rem 1.5rem;
-      border: 1px solid rgba(255,255,255,0.04);
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .feature-item:hover {
-      border-color: rgba(212,175,55,0.15);
-      background: rgba(255,255,255,0.02);
-    }
-    .feature-icon {
-      width: 48px;
-      height: 48px;
-      margin: 0 auto 1.5rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(212,175,55,0.2);
-      border-radius: 50%;
-    }
-    .feature-icon svg {
-      width: 20px;
-      height: 20px;
-      stroke: #d4af37;
-      fill: none;
-      stroke-width: 1.5;
-    }
-    .feature-item h3 {
-      font-size: 1rem;
-      font-weight: 500;
-      margin-bottom: 0.7rem;
-      color: #ffffff;
-      letter-spacing: 0.5px;
-    }
-    .feature-item p {
-      font-size: 0.85rem;
-      color: #a0a0a0;
-      font-weight: 300;
-      line-height: 1.7;
-    }
+    .features { background:#0d0d0d }
+    .features-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2.5rem; margin-top:3rem }
+    .feature-item { text-align:center; padding:2.5rem 1.5rem; border:1px solid rgba(255,255,255,.04); transition:all .4s cubic-bezier(.25,.46,.45,.94) }
+    .feature-item:hover { border-color:rgba(212,175,55,.15); background:rgba(255,255,255,.02) }
+    .feature-icon { width:48px; height:48px; margin:0 auto 1.5rem; display:flex; align-items:center; justify-content:center; border:1px solid rgba(212,175,55,.2); border-radius:50% }
+    .feature-icon svg { width:20px; height:20px; stroke:#d4af37; fill:none; stroke-width:1.5 }
+    .feature-item h3 { font-size:1rem; font-weight:500; margin-bottom:.7rem; color:#fff; letter-spacing:.5px }
+    .feature-item p { font-size:.85rem; color:#a0a0a0; font-weight:300; line-height:1.7 }
 
     /* ============================================================
-       CART SIDEBAR (Overlay)
+       CART SIDEBAR
        ============================================================ */
-    .cart-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: 2000;
-      background: rgba(0,0,0,0.7);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      opacity: 0;
-      visibility: hidden;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .cart-overlay.open {
-      opacity: 1;
-      visibility: visible;
-    }
-    .cart-sidebar {
-      position: fixed;
-      top: 0;
-      right: 0;
-      bottom: 0;
-      width: 420px;
-      max-width: 90vw;
-      z-index: 2001;
-      background: #0d0d0d;
-      border-left: 1px solid rgba(255,255,255,0.06);
-      padding: 2rem;
-      display: flex;
-      flex-direction: column;
-      transform: translateX(100%);
-      transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .cart-sidebar.open {
-      transform: translateX(0);
-    }
-    .cart-sidebar-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 2rem;
-      padding-bottom: 1rem;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
-    }
-    .cart-sidebar-header h2 {
-      font-size: 1.1rem;
-      font-weight: 500;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-    .cart-sidebar-header h2 span {
-      color: #a0a0a0;
-      font-weight: 300;
-    }
-    .cart-close {
-      width: 36px;
-      height: 36px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,0.08);
-      transition: all 0.4s ease;
-    }
-    .cart-close:hover {
-      border-color: rgba(255,255,255,0.2);
-    }
-    .cart-close svg {
-      width: 16px;
-      height: 16px;
-      stroke: #ffffff;
-      fill: none;
-      stroke-width: 1.5;
-    }
-    .cart-items {
-      flex: 1;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .cart-items.empty {
-      justify-content: center;
-      align-items: center;
-      color: #a0a0a0;
-      font-weight: 300;
-      font-size: 0.9rem;
-    }
-    .cart-item {
-      display: flex;
-      gap: 1rem;
-      padding: 1rem;
-      background: rgba(255,255,255,0.02);
-      border: 1px solid rgba(255,255,255,0.04);
-    }
-    .cart-item-image {
-      width: 60px;
-      height: 60px;
-      background: #1a1a1a;
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.6rem;
-      color: rgba(255,255,255,0.1);
-    }
-    .cart-item-info {
-      flex: 1;
-    }
-    .cart-item-name {
-      font-size: 0.85rem;
-      font-weight: 500;
-      color: #ffffff;
-      margin-bottom: 0.2rem;
-    }
-    .cart-item-price {
-      font-size: 0.8rem;
-      color: #a0a0a0;
-    }
-    .cart-item-qty {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      margin-top: 0.5rem;
-    }
-    .cart-item-qty button {
-      width: 24px;
-      height: 24px;
-      border: 1px solid rgba(255,255,255,0.1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.8rem;
-      transition: all 0.3s ease;
-    }
-    .cart-item-qty button:hover {
-      border-color: #d4af37;
-    }
-    .cart-item-qty span {
-      font-size: 0.85rem;
-      min-width: 20px;
-      text-align: center;
-    }
-    .cart-item-remove {
-      background: none;
-      border: none;
-      color: #a0a0a0;
-      font-size: 0.7rem;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      transition: color 0.3s ease;
-      padding: 0;
-    }
-    .cart-item-remove:hover {
-      color: #ff4444;
-    }
-
-    .cart-sidebar-footer {
-      border-top: 1px solid rgba(255,255,255,0.06);
-      padding-top: 1.5rem;
-      margin-top: 1rem;
-    }
-    .cart-total {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 1.1rem;
-      font-weight: 500;
-      margin-bottom: 1.2rem;
-    }
-    .cart-total span:last-child {
-      color: #d4af37;
-    }
-    .checkout-btn {
-      width: 100%;
-      padding: 1rem;
-      background: #d4af37;
-      color: #000000;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.6rem;
-    }
-    .checkout-btn:hover {
-      background: #e6c04c;
-    }
-    .checkout-btn:disabled {
-      opacity: 0.3;
-      cursor: default;
-    }
-    .checkout-btn:disabled:hover {
-      background: #d4af37;
-    }
-
-    /* Toast notification */
-    .toast {
-      position: fixed;
-      bottom: 2rem;
-      left: 50%;
-      transform: translateX(-50%) translateY(20px);
-      background: #1a1a1a;
-      border: 1px solid rgba(212,175,55,0.2);
-      padding: 0.8rem 2rem;
-      font-size: 0.85rem;
-      color: #ffffff;
-      opacity: 0;
-      visibility: hidden;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      z-index: 3000;
-      white-space: nowrap;
-      text-align: center;
-    }
-    .toast.show {
-      opacity: 1;
-      visibility: visible;
-      transform: translateX(-50%) translateY(0);
-    }
+    .cart-overlay { position:fixed; inset:0; z-index:2000; background:rgba(0,0,0,.7); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); opacity:0; visibility:hidden; transition:all .4s cubic-bezier(.25,.46,.45,.94) }
+    .cart-overlay.open { opacity:1; visibility:visible }
+    .cart-sidebar { position:fixed; top:0; right:0; bottom:0; width:420px; max-width:90vw; z-index:2001; background:#0d0d0d; border-left:1px solid rgba(255,255,255,.06); padding:2rem; display:flex; flex-direction:column; transform:translateX(100%); transition:transform .5s cubic-bezier(.25,.46,.45,.94) }
+    .cart-sidebar.open { transform:translateX(0) }
+    .cart-sidebar-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:2rem; padding-bottom:1rem; border-bottom:1px solid rgba(255,255,255,.06) }
+    .cart-sidebar-header h2 { font-size:1.1rem; font-weight:500; letter-spacing:1.5px; text-transform:uppercase }
+    .cart-sidebar-header h2 span { color:#a0a0a0; font-weight:300 }
+    .cart-close { width:36px; height:36px; display:flex; align-items:center; justify-content:center; border:1px solid rgba(255,255,255,.08); transition:all .4s ease }
+    .cart-close:hover { border-color:rgba(255,255,255,.2) }
+    .cart-close svg { width:16px; height:16px; stroke:#fff; fill:none; stroke-width:1.5 }
+    .cart-items { flex:1; overflow-y:auto; display:flex; flex-direction:column; gap:1rem }
+    .cart-items.empty { justify-content:center; align-items:center; color:#a0a0a0; font-weight:300; font-size:.9rem }
+    .cart-item { display:flex; gap:1rem; padding:1rem; background:rgba(255,255,255,.02); border:1px solid rgba(255,255,255,.04) }
+    .cart-item-image { width:60px; height:60px; background:#1a1a1a; flex-shrink:0; display:flex; align-items:center; justify-content:center; font-size:.6rem; color:rgba(255,255,255,.1) }
+    .cart-item-info { flex:1 }
+    .cart-item-name { font-size:.85rem; font-weight:500; color:#fff; margin-bottom:.2rem }
+    .cart-item-price { font-size:.8rem; color:#a0a0a0 }
+    .cart-item-qty { display:flex; align-items:center; gap:.5rem; margin-top:.5rem }
+    .cart-item-qty button { width:24px; height:24px; border:1px solid rgba(255,255,255,.1); display:flex; align-items:center; justify-content:center; font-size:.8rem; transition:all .3s ease }
+    .cart-item-qty button:hover { border-color:#d4af37 }
+    .cart-item-qty span { font-size:.85rem; min-width:20px; text-align:center }
+    .cart-item-remove { background:none; border:none; color:#a0a0a0; font-size:.7rem; letter-spacing:1px; text-transform:uppercase; transition:color .3s ease; padding:0 }
+    .cart-item-remove:hover { color:#ff4444 }
+    .cart-sidebar-footer { border-top:1px solid rgba(255,255,255,.06); padding-top:1.5rem; margin-top:1rem }
+    .cart-total { display:flex; justify-content:space-between; align-items:center; font-size:1.1rem; font-weight:500; margin-bottom:1.2rem }
+    .cart-total span:last-child { color:#d4af37 }
+    .checkout-btn { width:100%; padding:1rem; background:#d4af37; color:#000; font-size:.8rem; font-weight:600; letter-spacing:2.5px; text-transform:uppercase; transition:all .4s cubic-bezier(.25,.46,.45,.94); display:flex; align-items:center; justify-content:center; gap:.6rem }
+    .checkout-btn:hover { background:#e6c04c }
+    .checkout-btn:disabled { opacity:.3; cursor:default }
+    .checkout-btn:disabled:hover { background:#d4af37 }
+    .toast { position:fixed; bottom:2rem; left:50%; transform:translateX(-50%) translateY(20px); background:#1a1a1a; border:1px solid rgba(212,175,55,.2); padding:.8rem 2rem; font-size:.85rem; color:#fff; opacity:0; visibility:hidden; transition:all .4s cubic-bezier(.25,.46,.45,.94); z-index:3000; white-space:nowrap; text-align:center }
+    .toast.show { opacity:1; visibility:visible; transform:translateX(-50%) translateY(0) }
 
     /* ============================================================
        FOOTER
        ============================================================ */
-    .footer {
-      background: #0d0d0d;
-      border-top: 1px solid rgba(255,255,255,0.04);
-      padding: 4rem 2rem 2rem;
-    }
-    .footer-grid {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1fr;
-      gap: 3rem;
-      margin-bottom: 3rem;
-    }
-    .footer-brand .nav-logo {
-      display: inline-block;
-      margin-bottom: 1rem;
-    }
-    .footer-brand p {
-      font-size: 0.85rem;
-      color: #a0a0a0;
-      font-weight: 300;
-      line-height: 1.8;
-      max-width: 300px;
-    }
-    .footer-col h4 {
-      font-size: 0.75rem;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: #ffffff;
-      font-weight: 500;
-      margin-bottom: 1.2rem;
-    }
-    .footer-col a {
-      display: block;
-      font-size: 0.85rem;
-      color: #a0a0a0;
-      font-weight: 300;
-      margin-bottom: 0.6rem;
-      transition: color 0.3s ease;
-    }
-    .footer-col a:hover {
-      color: #ffffff;
-    }
-    .footer-social {
-      display: flex;
-      gap: 1rem;
-      margin-top: 1rem;
-    }
-    .footer-social a {
-      width: 36px;
-      height: 36px;
-      border: 1px solid rgba(255,255,255,0.08);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    }
-    .footer-social a:hover {
-      border-color: #d4af37;
-      background: rgba(212,175,55,0.08);
-    }
-    .footer-social svg {
-      width: 16px;
-      height: 16px;
-      fill: #a0a0a0;
-      transition: fill 0.3s ease;
-    }
-    .footer-social a:hover svg {
-      fill: #ffffff;
-    }
-    .footer-bottom {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding-top: 2rem;
-      border-top: 1px solid rgba(255,255,255,0.04);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-    .footer-bottom p {
-      font-size: 0.7rem;
-      color: #666;
-      letter-spacing: 0.5px;
-    }
-    .footer-bottom-links {
-      display: flex;
-      gap: 1.5rem;
-    }
-    .footer-bottom-links a {
-      font-size: 0.7rem;
-      color: #666;
-      transition: color 0.3s ease;
-    }
-    .footer-bottom-links a:hover {
-      color: #a0a0a0;
-    }
+    .footer { background:#0d0d0d; border-top:1px solid rgba(255,255,255,.04); padding:4rem 2rem 2rem }
+    .footer-grid { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:3rem; margin-bottom:3rem }
+    .footer-brand .nav-logo { display:inline-block; margin-bottom:1rem }
+    .footer-brand p { font-size:.85rem; color:#a0a0a0; font-weight:300; line-height:1.8; max-width:300px }
+    .footer-col h4 { font-size:.75rem; letter-spacing:2px; text-transform:uppercase; color:#fff; font-weight:500; margin-bottom:1.2rem }
+    .footer-col a { display:block; font-size:.85rem; color:#a0a0a0; font-weight:300; margin-bottom:.6rem; transition:color .3s ease }
+    .footer-col a:hover { color:#fff }
+    .footer-social { display:flex; gap:1rem; margin-top:1rem }
+    .footer-social a { width:36px; height:36px; border:1px solid rgba(255,255,255,.08); display:flex; align-items:center; justify-content:center; transition:all .4s cubic-bezier(.25,.46,.45,.94) }
+    .footer-social a:hover { border-color:#d4af37; background:rgba(212,175,55,.08) }
+    .footer-social svg { width:16px; height:16px; fill:#a0a0a0; transition:fill .3s ease }
+    .footer-social a:hover svg { fill:#fff }
+    .footer-bottom { max-width:1200px; margin:0 auto; padding-top:2rem; border-top:1px solid rgba(255,255,255,.04); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem }
+    .footer-bottom p { font-size:.7rem; color:#666; letter-spacing:.5px }
+    .footer-bottom-links { display:flex; gap:1.5rem }
+    .footer-bottom-links a { font-size:.7rem; color:#666; transition:color .3s ease }
+    .footer-bottom-links a:hover { color:#a0a0a0 }
 
     /* ============================================================
        RESPONSIVE
        ============================================================ */
-    @media (max-width: 1024px) {
-      .curatorial-grid {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-      }
-      .features-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .footer-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    @media (max-width: 768px) {
-      .navbar {
-        padding: 0.8rem 1.2rem;
-      }
-      .nav-links {
-        position: fixed;
-        top: 0;
-        right: -100%;
-        width: 75%;
-        height: 100vh;
-        flex-direction: column;
-        background: rgba(13,13,13,0.98);
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
-        padding: 6rem 2rem 2rem;
-        gap: 1.5rem;
-        align-items: flex-start;
-        transition: right 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        border-left: 1px solid rgba(255,255,255,0.06);
-      }
-      .nav-links.open {
-        right: 0;
-      }
-      .nav-links a {
-        font-size: 1rem;
-      }
-      .menu-toggle {
-        display: flex;
-      }
-
-      .section {
-        padding: 4rem 1.2rem;
-      }
-
-      .product-card {
-        min-width: 260px;
-        max-width: 260px;
-      }
-
-      .features-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr;
-        gap: 2rem;
-      }
-      .footer-bottom {
-        flex-direction: column;
-        text-align: center;
-      }
-
-      .cart-sidebar {
-        width: 100%;
-        max-width: 100vw;
-      }
-
-      .curatorial-visual {
-        aspect-ratio: 2 / 1;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .product-card {
-        min-width: 220px;
-        max-width: 220px;
-      }
-      .hero {
-        padding: 6rem 1.2rem 3rem;
-      }
-      .carousel-header {
-        padding: 0 1.2rem 2rem;
-      }
-      .carousel-wrapper {
-        padding: 0 1.2rem;
-      }
-    }
+    @media (max-width:1024px) { .curatorial-grid { grid-template-columns:1fr; gap:2rem } .features-grid { grid-template-columns:repeat(2,1fr) } .footer-grid { grid-template-columns:1fr 1fr } }
+    @media (max-width:768px) { .navbar { padding:.8rem 1.2rem } .nav-links { position:fixed; top:0; right:-100%; width:75%; height:100vh; flex-direction:column; background:rgba(13,13,13,.98); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); padding:6rem 2rem 2rem; gap:1.5rem; align-items:flex-start; transition:right .5s cubic-bezier(.25,.46,.45,.94); border-left:1px solid rgba(255,255,255,.06) } .nav-links.open { right:0 } .nav-links a { font-size:1rem } .menu-toggle { display:flex } .section { padding:4rem 1.2rem } .product-card { min-width:260px; max-width:260px } .features-grid { grid-template-columns:1fr } .footer-grid { grid-template-columns:1fr; gap:2rem } .footer-bottom { flex-direction:column; text-align:center } .cart-sidebar { width:100%; max-width:100vw } .curatorial-visual { aspect-ratio:2/1 } }
+    @media (max-width:480px) { .product-card { min-width:220px; max-width:220px } .hero { padding:6rem 1.2rem 3rem } .carousel-header { padding:0 1.2rem 2rem } .carousel-wrapper { padding:0 1.2rem } }
   </style>
 </head>
 <body>
@@ -1053,25 +495,25 @@
        NAVBAR
        ============================================================ -->
   <header class="navbar" id="navbar">
-    <a href="#" class="nav-logo">Toy<span>Tsuky</span></a>
-    <nav class="nav-links" id="navLinks">
+    <a href="#" class="nav-logo" aria-label="ToyTsuky inicio">Toy<span>Tsuky</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
       <a href="#hero" data-nav>Inicio</a>
       <a href="#productos" data-nav>Productos</a>
       <a href="#contacto" data-nav>Contacto</a>
-      <button class="cart-btn" id="cartToggle" aria-label="Abrir carrito">
-        <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-        <span class="cart-count" id="cartCount">0</span>
+      <button class="cart-btn" id="cartToggle" aria-label="Abrir carrito de compras">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" id="cartCount" aria-label="0 productos en el carrito">0</span>
       </button>
     </nav>
-    <div class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación">
       <span></span><span></span><span></span>
-    </div>
+    </button>
   </header>
 
   <!-- ============================================================
        HERO
        ============================================================ -->
-  <section class="hero" id="hero">
+  <section class="hero" id="hero" aria-label="Presentación principal">
     <div class="hero-content reveal">
       <span class="hero-badge">Colección Verano 2025</span>
       <h1 class="hero-title">
@@ -1079,39 +521,39 @@
         a <strong>Nivel <span class="accent">Élite</span></strong>
       </h1>
       <p class="hero-sub">
-        Curaduría exclusiva de productos TCG para coleccionistas e inversionistas.
+        Curaduría exclusiva de productos Pokémon TCG para coleccionistas e inversionistas en Colombia.
         Cada pieza es seleccionada, autenticada y entregada con garantía premium.
       </p>
-      <a href="#productos" class="hero-cta">
+      <a href="#productos" class="hero-cta" aria-label="Explorar colección de productos">
         Explorar Colección
-        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </a>
     </div>
-    <div class="scroll-indicator">
+    <div class="scroll-indicator" aria-hidden="true">
       <span>Descubrir</span>
       <div class="line"></div>
     </div>
   </section>
 
   <!-- ============================================================
-       CURATORIAL INTRO
+       CURATORIAL INTRO (Autenticidad)
        ============================================================ -->
-  <section class="curatorial section reveal">
+  <section class="curatorial section reveal" aria-labelledby="autenticidad-title">
     <div class="curatorial-grid">
-      <div class="curatorial-visual reveal">
+      <div class="curatorial-visual reveal" aria-hidden="true">
         <span>TCG</span>
       </div>
       <div>
         <span class="section-label">Curaduría Premium</span>
-        <h2 class="section-title">Autenticidad<br/>Garantizada</h2>
+        <h2 class="section-title" id="autenticidad-title">Autenticidad<br/>Garantizada</h2>
         <p class="section-desc" style="margin-bottom:1.5rem;">
-          En ToyTsuky cada producto pasa por un riguroso proceso de verificación.
+          En <strong>ToyTsuky</strong> cada producto Pokémon TCG pasa por un riguroso proceso de verificación.
           Trabajamos directamente con distribuidores certificados y casas de
-          calificación PSA para garantizar la autenticidad de cada carta y producto.
+          calificación <strong>PSA</strong> para garantizar la autenticidad de cada carta y producto.
         </p>
         <p class="section-desc">
           Desde Colombia para el mundo, ofrecemos la experiencia de compra más
-          exclusiva para verdaderos coleccionistas.
+          exclusiva para verdaderos coleccionistas e inversionistas de cartas Pokémon.
         </p>
       </div>
     </div>
@@ -1120,70 +562,70 @@
   <!-- ============================================================
        PRODUCT CAROUSEL
        ============================================================ -->
-  <section class="carousel-section" id="productos">
+  <section class="carousel-section" id="productos" aria-labelledby="productos-title">
     <div class="carousel-header reveal">
       <div>
         <span class="section-label">Productos</span>
-        <h2 class="section-title" style="margin-bottom:0;">Colección <br class="hide-mobile"/>Destacada</h2>
+        <h2 class="section-title" id="productos-title" style="margin-bottom:0;">Colección <br class="hide-mobile"/>Destacada</h2>
       </div>
-      <div class="carousel-nav">
-        <button class="carousel-arrow" id="carouselPrev" aria-label="Anterior">
-          <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+      <div class="carousel-nav" aria-label="Navegación del carrusel">
+        <button class="carousel-arrow" id="carouselPrev" aria-label="Anterior producto">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
         </button>
-        <button class="carousel-arrow" id="carouselNext" aria-label="Siguiente">
-          <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        <button class="carousel-arrow" id="carouselNext" aria-label="Siguiente producto">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
         </button>
       </div>
     </div>
     <div class="carousel-wrapper reveal">
-      <div class="carousel-track" id="carouselTrack">
-        <!-- Las tarjetas se generan dinámicamente con JS -->
+      <div class="carousel-track" id="carouselTrack" aria-label="Productos destacados">
+        <!-- Generado por JS -->
       </div>
     </div>
   </section>
 
   <!-- ============================================================
-       FEATURES
+       FEATURES (Por qué ToyTsuky)
        ============================================================ -->
-  <section class="features section" id="por-que">
+  <section class="features section" id="por-que" aria-labelledby="porque-title">
     <div class="reveal" style="text-align:center; margin-bottom:1rem;">
       <span class="section-label">Por qué ToyTsuky</span>
-      <h2 class="section-title">Una Experiencia<br/>de Coleccionista</h2>
+      <h2 class="section-title" id="porque-title">Una Experiencia<br/>de Coleccionista</h2>
     </div>
     <div class="features-grid">
-      <div class="feature-item reveal">
-        <div class="feature-icon">
+      <article class="feature-item reveal">
+        <div class="feature-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         </div>
         <h3>Autenticidad Garantizada</h3>
-        <p>Verificamos cada producto con distribuidores oficiales y casas de calificación internacionales.</p>
-      </div>
-      <div class="feature-item reveal">
-        <div class="feature-icon">
+        <p>Verificamos cada producto Pokémon TCG con distribuidores oficiales y casas de calificación internacionales como PSA.</p>
+      </article>
+      <article class="feature-item reveal">
+        <div class="feature-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
         </div>
-        <h3>Envíos Rápidos</h3>
-        <p>Entregas en toda Colombia con empaque profesional y seguimiento en tiempo real.</p>
-      </div>
-      <div class="feature-item reveal">
-        <div class="feature-icon">
+        <h3>Envíos Rápidos a Colombia</h3>
+        <p>Entregas en toda Colombia con empaque profesional, seguro y seguimiento en tiempo real. Ciudades principales en 1-3 días.</p>
+      </article>
+      <article class="feature-item reveal">
+        <div class="feature-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
         </div>
         <h3>Empaque Premium</h3>
-        <p>Cada envío incluye protección profesional, certificado de autenticidad y empaque de colección.</p>
-      </div>
+        <p>Cada envío incluye protección profesional, certificado de autenticidad y empaque de colección para garantizar que tu producto llegue en perfecto estado.</p>
+      </article>
     </div>
   </section>
 
   <!-- ============================================================
        CART OVERLAY & SIDEBAR
        ============================================================ -->
-  <div class="cart-overlay" id="cartOverlay"></div>
-  <aside class="cart-sidebar" id="cartSidebar">
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+  <aside class="cart-sidebar" id="cartSidebar" aria-label="Carrito de compras">
     <div class="cart-sidebar-header">
       <h2>Carrito <span id="cartItemCount">(0)</span></h2>
       <button class="cart-close" id="cartClose" aria-label="Cerrar carrito">
-        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
     </div>
     <div class="cart-items empty" id="cartItems">
@@ -1195,27 +637,19 @@
         <span id="cartTotal">$0 COP</span>
       </div>
       <!-- ============================================================
-           BOTÓN DE PAGO — PASARELA AUTOMÁTICA
-           ============================================================
-           INSTRUCCIONES:
-           Reemplaza la URL en window.location.href dentro de la función
-           `handleCheckout()` (al final del script) con tu link de pago
-           directo de WOMBI, BOLD o MERCADO PAGO.
-
-           Ejemplos:
-           - Wompi:  https://checkout.wompi.co/p/TU_LINK
-           - Bold:   https://checkout.bold.co/payment/TU_LINK
-           - Mercado Pago: https://www.mercadopago.com.co/checkout/v1/redirect?pref_id=TU_PREF
+           PASARELA DE PAGO:
+           Reemplaza la URL en handleCheckout() (en el script)
+           con tu link de Wompi, Bold o Mercado Pago.
            ============================================================ -->
       <button class="checkout-btn" id="checkoutBtn" disabled>
         Proceder al Pago
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </button>
     </div>
   </aside>
 
-  <!-- Toast notification -->
-  <div class="toast" id="toast"></div>
+  <!-- Toast -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
 
   <!-- ============================================================
        FOOTER
@@ -1224,46 +658,43 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="nav-logo">Toy<span>Tsuky</span></span>
-        <p>Coleccionismo Pokémon TCG de nivel élite. Curaduría premium, autenticidad garantizada. Colombia.</p>
+        <p>Tienda premium de Pokémon TCG en Colombia. Curaduría exclusiva, autenticidad garantizada. Especialistas en cartas coleccionables, Booster Boxes, Elite Trainer Boxes y cartas graduadas PSA para coleccionistas e inversionistas.</p>
         <div class="footer-social">
-          <a href="#" aria-label="Instagram" title="Instagram">
-            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+          <a href="https://www.instagram.com/toytsuky" target="_blank" rel="noopener noreferrer" aria-label="Instagram de ToyTsuky" title="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
           </a>
-          <a href="#" aria-label="Twitter / X" title="Twitter">
-            <svg viewBox="0 0 24 24"><path d="M4 4l11.733 16h4.267l-11.733 -16zM4 20l6.768 -6.768M17.232 4.232l-6.768 6.768"/></svg>
+          <a href="https://www.tiktok.com/@toytsuky" target="_blank" rel="noopener noreferrer" aria-label="TikTok de ToyTsuky" title="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
           </a>
-          <a href="#" aria-label="TikTok" title="TikTok">
-            <svg viewBox="0 0 24 24"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
-          </a>
-          <a href="#" aria-label="WhatsApp" title="WhatsApp">
-            <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <a href="https://wa.me/57XXXXXXXXX" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de ToyTsuky" title="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
           </a>
         </div>
       </div>
-      <div class="footer-col">
+      <nav class="footer-col" aria-label="Enlaces de productos">
         <h4>Productos</h4>
-        <a href="#">Booster Boxes</a>
-        <a href="#">Elite Trainer Box</a>
-        <a href="#">Cartas Graduadas</a>
-        <a href="#">Accesorios</a>
-      </div>
-      <div class="footer-col">
+        <a href="#productos">Booster Boxes</a>
+        <a href="#productos">Elite Trainer Box</a>
+        <a href="#productos">Cartas Graduadas PSA</a>
+        <a href="#productos">Accesorios</a>
+      </nav>
+      <nav class="footer-col" aria-label="Enlaces de compañía">
         <h4>Compañía</h4>
         <a href="#">Sobre Nosotros</a>
         <a href="#">Blog</a>
-        <a href="#">Términos</a>
-        <a href="#">Privacidad</a>
-      </div>
-      <div class="footer-col">
+        <a href="#">Términos del Servicio</a>
+        <a href="#">Política de Privacidad</a>
+      </nav>
+      <nav class="footer-col" aria-label="Enlaces de soporte">
         <h4>Soporte</h4>
         <a href="#">FAQ</a>
         <a href="#">Envíos</a>
         <a href="#">Garantía</a>
         <a href="#">Contacto</a>
-      </div>
+      </nav>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2025 ToyTsuky. Todos los derechos reservados.</p>
+      <p>&copy; 2025 ToyTsuky. Pokémon TCG Store Colombia. Todos los derechos reservados.</p>
       <div class="footer-bottom-links">
         <a href="#">Términos del Servicio</a>
         <a href="#">Política de Privacidad</a>
@@ -1275,477 +706,219 @@
     /* ============================================================
        TOYTsUKY — E-COMMERCE ENGINE
        ============================================================ */
-
-    // =============================================================
-    // 1. PRODUCTOS (Catálogo de ejemplo)
-    // =============================================================
     const products = [
-      {
-        id: 1,
-        name: 'Scarlet & Violet — Booster Box',
-        category: 'Booster Box',
-        price: 429000,
-        image: null,
-        gradient: 'linear-gradient(145deg, #1a1a2e, #16213e)',
-        badge: 'Nuevo'
-      },
-      {
-        id: 2,
-        name: 'Paldean Fates — Elite Trainer Box',
-        category: 'Elite Trainer Box',
-        price: 215000,
-        image: null,
-        gradient: 'linear-gradient(145deg, #2d1b3d, #1a1a2e)',
-        badge: 'Más Vendido'
-      },
-      {
-        id: 3,
-        name: 'Charizard VMAX — PSA 10',
-        category: 'Carta Graduada',
-        price: 1890000,
-        image: null,
-        gradient: 'linear-gradient(145deg, #3d1a1a, #1a1a2e)',
-        badge: 'Premium'
-      },
-      {
-        id: 4,
-        name: '151 Ultra Premium Collection',
-        category: 'Colección Especial',
-        price: 675000,
-        image: null,
-        gradient: 'linear-gradient(145deg, #1a2d1a, #16213e)',
-        badge: 'Edición Limitada'
-      },
-      {
-        id: 5,
-        name: 'Evolving Skies — Booster Box',
-        category: 'Booster Box',
-        price: 2150000,
-        image: null,
-        gradient: 'linear-gradient(145deg, #1a1a2e, #2d1b3d)',
-        badge: 'Inversión'
-      },
-      {
-        id: 6,
-        name: 'Moonbreon Umbreon VMAX — PSA 10',
-        category: 'Carta Graduada',
-        price: 5200000,
-        image: null,
-        gradient: 'linear-gradient(145deg, #0d0d1a, #1a1a2e)',
-        badge: 'Ultra Premium'
-      }
+      { id:1, name:'Scarlet & Violet — Booster Box', category:'Booster Box', price:429000, image:null, gradient:'linear-gradient(145deg,#1a1a2e,#16213e)', badge:'Nuevo' },
+      { id:2, name:'Paldean Fates — Elite Trainer Box', category:'Elite Trainer Box', price:215000, image:null, gradient:'linear-gradient(145deg,#2d1b3d,#1a1a2e)', badge:'Más Vendido' },
+      { id:3, name:'Charizard VMAX — PSA 10', category:'Carta Graduada', price:1890000, image:null, gradient:'linear-gradient(145deg,#3d1a1a,#1a1a2e)', badge:'Premium' },
+      { id:4, name:'151 Ultra Premium Collection', category:'Colección Especial', price:675000, image:null, gradient:'linear-gradient(145deg,#1a2d1a,#16213e)', badge:'Edición Limitada' },
+      { id:5, name:'Evolving Skies — Booster Box', category:'Booster Box', price:2150000, image:null, gradient:'linear-gradient(145deg,#1a1a2e,#2d1b3d)', badge:'Inversión' },
+      { id:6, name:'Moonbreon Umbreon VMAX — PSA 10', category:'Carta Graduada', price:5200000, image:null, gradient:'linear-gradient(145deg,#0d0d1a,#1a1a2e)', badge:'Ultra Premium' }
     ];
 
-    // =============================================================
-    // 2. ESTADO DEL CARRITO
-    // =============================================================
     let cart = [];
     let isCartOpen = false;
 
-    // =============================================================
-    // 3. RENDER: Productos en el carrusel
-    // =============================================================
+    function formatCOP(amount) { return amount.toLocaleString('es-CO') }
+
     function renderProducts() {
       const track = document.getElementById('carouselTrack');
       track.innerHTML = products.map(p => {
         const imgContent = p.image
           ? `<img src="${p.image}" alt="${p.name}" loading="lazy" />`
           : `<div class="placeholder" style="background:${p.gradient};width:100%;height:100%;display:flex;align-items:center;justify-content:center;">
-               <span style="color:rgba(255,255,255,0.06);font-size:1.2rem;letter-spacing:4px;text-transform:uppercase;font-weight:100;">${p.category.split(' ')[0]}</span>
+               <span style="color:rgba(255,255,255,.06);font-size:1.2rem;letter-spacing:4px;text-transform:uppercase;font-weight:100;">${p.category.split(' ')[0]}</span>
              </div>`;
-        return `
-          <div class="product-card" data-id="${p.id}">
-            <div class="product-card-image">${imgContent}</div>
-            <div class="product-card-body">
-              <div class="product-card-category">${p.badge}</div>
-              <div class="product-card-name">${p.name}</div>
-              <div class="product-card-price">$${formatCOP(p.price)} <span class="cop">COP</span></div>
-              <button class="product-card-btn" data-add="${p.id}">
-                Adquirir
-              </button>
+        return `<article class="product-card" data-id="${p.id}">
+            <div class="product-card-inner">
+              <div class="product-card-image">
+                ${imgContent}
+                <div class="card-holographic"></div>
+                <div class="card-spotlight"></div>
+                <div class="card-shine"></div>
+                <div class="card-energy"></div>
+              </div>
+              <div class="product-card-body">
+                <div class="product-card-category">${p.badge}</div>
+                <h3 class="product-card-name">${p.name}</h3>
+                <div class="product-card-price">$${formatCOP(p.price)} <span class="cop">COP</span></div>
+                <button class="product-card-btn" data-add="${p.id}" aria-label="Adquirir ${p.name}">
+                  Adquirir
+                </button>
+              </div>
             </div>
-          </div>`;
+          </article>`;
       }).join('');
-
-      // Event listeners a botones "Adquirir"
       track.querySelectorAll('[data-add]').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          e.stopPropagation();
-          const id = parseInt(btn.dataset.add);
-          addToCart(id);
-          animateButton(btn);
-        });
+        btn.addEventListener('click', (e) => { addToCart(parseInt(btn.dataset.add)); animateButton(btn) });
       });
     }
 
-    // =============================================================
-    // 4. FORMATO: Pesos Colombianos
-    // =============================================================
-    function formatCOP(amount) {
-      return amount.toLocaleString('es-CO');
+    function addToCart(id) {
+      const p = products.find(x => x.id === id); if (!p) return;
+      const ex = cart.find(x => x.id === id);
+      ex ? ex.qty++ : cart.push({ ...p, qty: 1 });
+      updateCartUI(); showToast(`${p.name} agregado al carrito`);
+      if (!isCartOpen) openCart();
     }
+    function removeFromCart(id) { cart = cart.filter(x => x.id !== id); updateCartUI(); if (!cart.length) closeCart() }
+    function changeQty(id, d) { const i = cart.find(x => x.id === id); if (!i) return; i.qty += d; if (i.qty <= 0) removeFromCart(id); else updateCartUI() }
+    function getCartTotal() { return cart.reduce((s,i) => s + i.price * i.qty, 0) }
+    function getCartCount() { return cart.reduce((s,i) => s + i.qty, 0) }
 
-    // =============================================================
-    // 5. FUNCIONES DEL CARRITO
-    // =============================================================
-    function addToCart(productId) {
-      const product = products.find(p => p.id === productId);
-      if (!product) return;
-
-      const existing = cart.find(item => item.id === productId);
-      if (existing) {
-        existing.qty += 1;
-      } else {
-        cart.push({ ...product, qty: 1 });
-      }
-
-      updateCartUI();
-      showToast(`${product.name} agregado al carrito`);
-      if (!isCartOpen) {
-        openCart();
-      }
-    }
-
-    function removeFromCart(productId) {
-      cart = cart.filter(item => item.id !== productId);
-      updateCartUI();
-      if (cart.length === 0) {
-        closeCart();
-      }
-    }
-
-    function changeQty(productId, delta) {
-      const item = cart.find(i => i.id === productId);
-      if (!item) return;
-      item.qty += delta;
-      if (item.qty <= 0) {
-        removeFromCart(productId);
-        return;
-      }
-      updateCartUI();
-    }
-
-    function getCartTotal() {
-      return cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-    }
-
-    function getCartCount() {
-      return cart.reduce((sum, item) => sum + item.qty, 0);
-    }
-
-    // =============================================================
-    // 6. UI: Actualizar carrito (sidebar + contador navbar)
-    // =============================================================
     function updateCartUI() {
-      const count = getCartCount();
-      const total = getCartTotal();
+      const c = getCartCount(), t = getCartTotal();
       const countEl = document.getElementById('cartCount');
-      const itemCountEl = document.getElementById('cartItemCount');
-      const totalEl = document.getElementById('cartTotal');
-      const itemsEl = document.getElementById('cartItems');
-      const checkoutBtn = document.getElementById('checkoutBtn');
-
-      countEl.textContent = count;
-      countEl.classList.remove('pop');
-      void countEl.offsetWidth; // reflow
-      if (count > 0) countEl.classList.add('pop');
-
-      itemCountEl.textContent = `(${count})`;
-      totalEl.textContent = `$${formatCOP(total)} COP`;
-
-      if (cart.length === 0) {
-        itemsEl.classList.add('empty');
-        itemsEl.innerHTML = '<p>Tu carrito está vacío</p>';
-        checkoutBtn.disabled = true;
+      document.getElementById('cartItemCount').textContent = `(${c})`;
+      document.getElementById('cartTotal').textContent = `$${formatCOP(t)} COP`;
+      countEl.textContent = c;
+      countEl.classList.remove('pop'); void countEl.offsetWidth; if (c > 0) countEl.classList.add('pop');
+      const items = document.getElementById('cartItems'), btn = document.getElementById('checkoutBtn');
+      if (!cart.length) {
+        items.classList.add('empty'); items.innerHTML = '<p>Tu carrito está vacío</p>'; btn.disabled = true;
       } else {
-        itemsEl.classList.remove('empty');
-        itemsEl.innerHTML = cart.map(item => `
+        items.classList.remove('empty');
+        items.innerHTML = cart.map(i => `
           <div class="cart-item">
-            <div class="cart-item-image" style="background:${item.gradient || '#1a1a1a'}">
-              <span style="color:rgba(255,255,255,0.08);font-size:0.5rem;">TCG</span>
-            </div>
+            <div class="cart-item-image" style="background:${i.gradient||'#1a1a1a'}"><span style="color:rgba(255,255,255,.08);font-size:.5rem;">TCG</span></div>
             <div class="cart-item-info">
-              <div class="cart-item-name">${item.name}</div>
-              <div class="cart-item-price">$${formatCOP(item.price)} COP c/u</div>
+              <div class="cart-item-name">${i.name}</div>
+              <div class="cart-item-price">$${formatCOP(i.price)} COP c/u</div>
               <div class="cart-item-qty">
-                <button onclick="changeQty(${item.id}, -1)">−</button>
-                <span>${item.qty}</span>
-                <button onclick="changeQty(${item.id}, 1)">+</button>
-                <button class="cart-item-remove" onclick="removeFromCart(${item.id})">Eliminar</button>
+                <button onclick="changeQty(${i.id},-1)" aria-label="Reducir cantidad">−</button>
+                <span>${i.qty}</span>
+                <button onclick="changeQty(${i.id},1)" aria-label="Aumentar cantidad">+</button>
+                <button class="cart-item-remove" onclick="removeFromCart(${i.id})">Eliminar</button>
               </div>
             </div>
           </div>
         `).join('');
-        checkoutBtn.disabled = false;
+        btn.disabled = false;
       }
     }
 
-    // =============================================================
-    // 7. CART SIDEBAR (open / close)
-    // =============================================================
-    function openCart() {
-      isCartOpen = true;
-      document.getElementById('cartSidebar').classList.add('open');
-      document.getElementById('cartOverlay').classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
+    function openCart() { isCartOpen = true; document.getElementById('cartSidebar').classList.add('open'); document.getElementById('cartOverlay').classList.add('open'); document.body.style.overflow = 'hidden' }
+    function closeCart() { isCartOpen = false; document.getElementById('cartSidebar').classList.remove('open'); document.getElementById('cartOverlay').classList.remove('open'); document.body.style.overflow = '' }
 
-    function closeCart() {
-      isCartOpen = false;
-      document.getElementById('cartSidebar').classList.remove('open');
-      document.getElementById('cartOverlay').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    document.getElementById('cartToggle').addEventListener('click', (e) => {
-      e.preventDefault();
-      if (isCartOpen) closeCart();
-      else openCart();
-    });
-
+    document.getElementById('cartToggle').addEventListener('click', e => { e.preventDefault(); isCartOpen ? closeCart() : openCart() });
     document.getElementById('cartClose').addEventListener('click', closeCart);
     document.getElementById('cartOverlay').addEventListener('click', closeCart);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && isCartOpen) closeCart() });
 
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && isCartOpen) closeCart();
-    });
-
-    // =============================================================
-    // 8. BOTÓN DE PAGO — PASARELA AUTOMÁTICA
-    // =============================================================
-    // INSTRUCCIONES PARA CONFIGURAR TU PASARELA DE PAGO:
-    //
-    // 1. Crea tu link de pago en WOMBI, BOLD o MERCADO PAGO
-    // 2. Reemplaza la URL en la línea `window.location.href = '...'`
-    //    dentro de la función handleCheckout() más abajo.
-    //
-    // Ejemplos de URLs:
-    //   - Wompi:  https://checkout.wompi.co/p/TU_ENLACE_AQUI
-    //   - Bold:   https://checkout.bold.co/payment/TU_ENLACE_AQUI
-    //   - Mercado Pago: https://www.mercadopago.com.co/checkout/v1/redirect?pref_id=TU_PREF_ID
-    //
-    // También puedes personalizar el mensaje del toast y los datos
-    // que se envían en el cuerpo del POST si usas tu propia API.
-    // =============================================================
-
+    /* ============================================================
+       PASARELA DE PAGO — CONFIGURACIÓN
+       ============================================================
+       Reemplaza la línea comentada con tu link de pago real:
+       - Wompi:  window.location.href = 'https://checkout.wompi.co/p/TU_LINK'
+       - Bold:   window.location.href = 'https://checkout.bold.co/payment/TU_LINK'
+       - Mercado Pago: window.location.href = 'https://www.mercadopago.com.co/checkout/v1/redirect?pref_id=TU_PREF'
+       ============================================================ */
     function handleCheckout() {
-      if (cart.length === 0) return;
-
-      // Construir resumen de la orden
-      const orderSummary = cart.map(item =>
-        `${item.name} x${item.qty} — $${formatCOP(item.price * item.qty)} COP`
-      ).join('\n');
-
-      const total = getCartTotal();
-
-      console.log('=== TOYTsUKY — NUEVA ORDEN ===');
-      console.log('Productos:');
-      cart.forEach(item => {
-        console.log(`  - ${item.name} x${item.qty} = $${formatCOP(item.price * item.qty)} COP`);
-      });
-      console.log(`Total: $${formatCOP(total)} COP`);
-      console.log('===============================');
-
-      // =============================================================
-      // *** REEMPLAZA ESTA URL CON TU LINK DE PAGO ***
-      // =============================================================
-      // Ejemplo con Wompi:
-      // window.location.href = 'https://checkout.wompi.co/p/TU_ENLACE_AQUI';
-      //
-      // Ejemplo con Bold:
-      // window.location.href = 'https://checkout.bold.co/payment/TU_ENLACE_AQUI';
-      //
-      // Ejemplo con Mercado Pago:
-      // window.location.href = 'https://www.mercadopago.com.co/checkout/v1/redirect?pref_id=TU_PREF_ID';
-      // =============================================================
-
+      if (!cart.length) return;
       showToast('Redirigiendo a la pasarela de pago...');
-
-      // Simulación: muestra la orden en consola y reinicia el carrito
       setTimeout(() => {
-        alert(`¡Gracias por tu compra en ToyTsuky!\n\nResumen de la orden:\n${orderSummary}\n\nTotal: $${formatCOP(total)} COP\n\n(Modo demostración — reemplaza la URL en handleCheckout() con tu link de pago real)`);
-        cart = [];
-        updateCartUI();
-        closeCart();
+        alert(`¡Gracias por tu compra en ToyTsuky!\n\nResumen:\n${cart.map(i => `${i.name} x${i.qty} — $${formatCOP(i.price*i.qty)} COP`).join('\n')}\n\nTotal: $${formatCOP(getCartTotal())} COP\n\n(Modo demo — configura tu link de pago en handleCheckout())`);
+        cart = []; updateCartUI(); closeCart();
       }, 800);
     }
-
     document.getElementById('checkoutBtn').addEventListener('click', handleCheckout);
 
-    // =============================================================
-    // 9. ANIMACIÓN: botón "Adquirir" feedback
-    // =============================================================
-    function animateButton(btn) {
-      btn.classList.add('added');
-      btn.textContent = '✓ Agregado';
-      setTimeout(() => {
-        btn.classList.remove('added');
-        btn.textContent = 'Adquirir';
-      }, 1200);
-    }
+    function animateButton(btn) { btn.classList.add('added'); btn.textContent = '✓ Agregado'; setTimeout(() => { btn.classList.remove('added'); btn.textContent = 'Adquirir' }, 1200) }
+    function showToast(m) { const t = document.getElementById('toast'); t.textContent = m; t.classList.add('show'); clearTimeout(t._timeout); t._timeout = setTimeout(() => t.classList.remove('show'), 2500) }
 
-    // =============================================================
-    // 10. TOAST NOTIFICATION
-    // =============================================================
-    function showToast(message) {
-      const toast = document.getElementById('toast');
-      toast.textContent = message;
-      toast.classList.add('show');
-      clearTimeout(toast._timeout);
-      toast._timeout = setTimeout(() => {
-        toast.classList.remove('show');
-      }, 2500);
-    }
-
-    // =============================================================
-    // 11. CARRUSEL: Navegación con swipe y flechas
-    // =============================================================
+    /* ============================================================
+       CAROUSEL
+       ============================================================ */
     let currentSlide = 0;
-
     function updateCarousel() {
-      const track = document.getElementById('carouselTrack');
-      const cards = track.querySelectorAll('.product-card');
-      if (cards.length === 0) return;
-
-      const wrapper = document.getElementById('carouselTrack').parentElement;
-      const wrapperWidth = wrapper.offsetWidth;
-      const card = cards[0];
-      const cardWidth = card.offsetWidth + 24; // width + gap
-      const visible = Math.floor(wrapperWidth / cardWidth);
-      const maxSlide = Math.max(0, cards.length - visible);
-
-      currentSlide = Math.min(currentSlide, maxSlide);
-      currentSlide = Math.max(0, currentSlide);
-
-      const offset = currentSlide * cardWidth;
-      track.style.transform = `translateX(-${offset}px)`;
-
+      const track = document.getElementById('carouselTrack'), cards = track.querySelectorAll('.product-card');
+      if (!cards.length) return;
+      const wrap = track.parentElement, wrapW = wrap.offsetWidth, cardW = cards[0].offsetWidth + 24;
+      const visible = Math.floor(wrapW / cardW), max = Math.max(0, cards.length - visible);
+      currentSlide = Math.min(currentSlide, max); currentSlide = Math.max(0, currentSlide);
+      track.style.transform = `translateX(-${currentSlide * cardW}px)`;
       document.getElementById('carouselPrev').disabled = currentSlide === 0;
-      document.getElementById('carouselNext').disabled = currentSlide >= maxSlide;
+      document.getElementById('carouselNext').disabled = currentSlide >= max;
     }
+    document.getElementById('carouselNext').addEventListener('click', () => { currentSlide++; updateCarousel() });
+    document.getElementById('carouselPrev').addEventListener('click', () => { currentSlide--; updateCarousel() });
 
-    document.getElementById('carouselNext').addEventListener('click', () => {
-      currentSlide++;
-      updateCarousel();
-    });
-
-    document.getElementById('carouselPrev').addEventListener('click', () => {
-      currentSlide--;
-      updateCarousel();
-    });
-
-    // Touch / swipe support
     let touchStartX = 0;
-    let touchEndX = 0;
-
-    document.getElementById('carouselTrack').addEventListener('touchstart', (e) => {
-      touchStartX = e.changedTouches[0].screenX;
-    }, { passive: true });
-
-    document.getElementById('carouselTrack').addEventListener('touchend', (e) => {
-      touchEndX = e.changedTouches[0].screenX;
-      const diff = touchStartX - touchEndX;
-      if (Math.abs(diff) > 50) {
-        if (diff > 0) {
-          document.getElementById('carouselNext').click();
-        } else {
-          document.getElementById('carouselPrev').click();
-        }
-      }
-    }, { passive: true });
-
+    document.getElementById('carouselTrack').addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX }, { passive: true });
+    document.getElementById('carouselTrack').addEventListener('touchend', e => { const d = touchStartX - e.changedTouches[0].screenX; if (Math.abs(d) > 50) { d > 0 ? document.getElementById('carouselNext').click() : document.getElementById('carouselPrev').click() } }, { passive: true });
     window.addEventListener('resize', updateCarousel);
 
-    // =============================================================
-    // 12. SCROLL REVEAL (Intersection Observer)
-    // =============================================================
+    /* ============================================================
+       SCROLL REVEAL
+       ============================================================ */
     function initScrollReveal() {
-      const elements = document.querySelectorAll('.reveal');
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, {
-        threshold: 0.1,
-        rootMargin: '0px 0px -40px 0px'
-      });
-      elements.forEach(el => observer.observe(el));
+      const obs = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target) } }) }, { threshold: .1, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
     }
 
-    // =============================================================
-    // 13. NAVBAR: scroll effect + menú móvil
-    // =============================================================
+    /* ============================================================
+       NAVBAR
+       ============================================================ */
     function initNavbar() {
       const navbar = document.getElementById('navbar');
-      let lastScroll = 0;
+      window.addEventListener('scroll', () => { window.scrollY > 50 ? navbar.classList.add('scrolled') : navbar.classList.remove('scrolled') }, { passive: true });
+      const toggle = document.getElementById('menuToggle'), links = document.getElementById('navLinks');
+      toggle.addEventListener('click', () => { toggle.classList.toggle('active'); links.classList.toggle('open'); document.body.style.overflow = links.classList.contains('open') ? 'hidden' : '' });
+      document.querySelectorAll('[data-nav]').forEach(a => { a.addEventListener('click', () => { toggle.classList.remove('active'); links.classList.remove('open'); document.body.style.overflow = '' }) });
+    }
 
-      window.addEventListener('scroll', () => {
-        const curr = window.scrollY;
-        if (curr > 50) {
-          navbar.classList.add('scrolled');
-        } else {
-          navbar.classList.remove('scrolled');
+    document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', function(e) { const t = document.querySelector(this.getAttribute('href')); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }) } }) });
+
+    /* ============================================================
+       PREMIUM PRODUCT INTERACTIONS — 3D Cursor, Spotlight,
+       Parallax, Holographic, Shine Sweep, Energy Wave
+       ============================================================ */
+    function initPremiumEffects() {
+      const cards = document.querySelectorAll('.product-card');
+      if (!cards.length) return;
+      cards.forEach(card => {
+        const inner = card.querySelector('.product-card-inner');
+        const spotlight = card.querySelector('.card-spotlight');
+        const holographic = card.querySelector('.card-holographic');
+        const shine = card.querySelector('.card-shine');
+        const energy = card.querySelector('.card-energy');
+        let mx = 0.5, my = 0.5, tx = 0.5, ty = 0.5, sO = 0, hO = 0, aid = null, hovering = false, interacting = false;
+        function upd() {
+          mx += (tx - mx) * 0.12; my += (ty - my) * 0.12;
+          const px = mx * 100, py = my * 100;
+          // Spotlight
+          const tSO = (hovering || interacting) ? (interacting ? .7 : .45) : 0; sO += (tSO - sO) * 0.12;
+          if (spotlight) { spotlight.style.background = `radial-gradient(circle at ${px}% ${py}%,rgba(255,255,255,.18) 0%,rgba(255,255,255,.05) 25%,rgba(212,175,55,.03) 40%,transparent 60%)`; spotlight.style.opacity = String(sO) }
+          // Parallax
+          if (inner) { const ry = (mx - .5) * 8, rx = (my - .5) * -8; inner.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg)` }
+          // Adaptive shadow
+          const sx = (mx - .5) * 30, sy = (my - .5) * 30, d = Math.hypot(mx - .5, my - .5) * 2, gi = Math.max(0, .12 - d * .08);
+          card.style.boxShadow = `${-sx}px ${-sy}px ${20 + Math.abs(sx)}px rgba(212,175,55,${gi}), ${-sx * .5}px ${-sy * .5}px ${40 + Math.abs(sx)}px rgba(0,0,0,.5)`;
+          // Holographic
+          const tHO = (hovering || interacting) ? (interacting ? .5 : .25) : 0; hO += (tHO - hO) * 0.1;
+          if (holographic) { holographic.style.backgroundPosition = `${50 + (mx - .5) * 30}% ${50 + (my - .5) * 30}%`; holographic.style.opacity = String(hO) }
+          if (Math.abs(mx - tx) > .001 || Math.abs(my - ty) > .001 || sO > .005 || hO > .005 || hovering || interacting) { aid = requestAnimationFrame(upd) } else { aid = null }
         }
-        lastScroll = curr;
-      }, { passive: true });
-
-      // Mobile menu toggle
-      const toggle = document.getElementById('menuToggle');
-      const links = document.getElementById('navLinks');
-      const navAnchors = document.querySelectorAll('[data-nav]');
-
-      toggle.addEventListener('click', () => {
-        toggle.classList.toggle('active');
-        links.classList.toggle('open');
-        document.body.style.overflow = links.classList.contains('open') ? 'hidden' : '';
-      });
-
-      navAnchors.forEach(a => {
-        a.addEventListener('click', () => {
-          toggle.classList.remove('active');
-          links.classList.remove('open');
-          document.body.style.overflow = '';
-        });
-      });
-
-      // Close mobile menu on resize to desktop
-      window.addEventListener('resize', () => {
-        if (window.innerWidth > 768) {
-          toggle.classList.remove('active');
-          links.classList.remove('open');
-          document.body.style.overflow = '';
+        function mv(cx, cy) { hovering = true; const r = card.getBoundingClientRect(); tx = Math.min(1, Math.max(0, (cx - r.left) / r.width)); ty = Math.min(1, Math.max(0, (cy - r.top) / r.height)); if (!aid) aid = requestAnimationFrame(upd) }
+        function lv() { hovering = false; interacting = false; tx = .5; ty = .5; if (!aid) aid = requestAnimationFrame(upd) }
+        function clk(cx, cy) {
+          interacting = true;
+          const r = card.getBoundingClientRect(), ex = ((cx - r.left) / r.width) * 100, ey = ((cy - r.top) / r.height) * 100;
+          if (shine) { shine.classList.remove('active'); void shine.offsetWidth; shine.classList.add('active'); setTimeout(() => shine.classList.remove('active'), 1e3) }
+          if (energy) { energy.style.setProperty('--ewx', ex + '%'); energy.style.setProperty('--ewy', ey + '%'); energy.style.background = `radial-gradient(circle at ${ex}% ${ey}%,rgba(255,255,255,.35) 0%,rgba(212,175,55,.15) 20%,rgba(255,255,255,.05) 40%,transparent 60%)`; energy.classList.remove('active'); void energy.offsetWidth; energy.classList.add('active'); setTimeout(() => { energy.classList.remove('active'); energy.style.background = '' }, 800) }
+          if (spotlight) spotlight.style.background = `radial-gradient(circle at ${ex}% ${ey}%,rgba(255,255,255,.3) 0%,rgba(100,255,255,.1) 20%,rgba(212,175,55,.08) 35%,transparent 55%)`;
+          setTimeout(() => { interacting = false }, 300);
         }
+        let tf = false;
+        card.addEventListener('mousemove', e => mv(e.clientX, e.clientY), { passive: true });
+        card.addEventListener('mouseleave', lv, { passive: true });
+        card.addEventListener('click', e => { if (tf) return; clk(e.clientX, e.clientY) });
+        card.addEventListener('touchstart', e => { tf = true; setTimeout(() => { tf = false }, 500); const t = e.changedTouches[0]; mv(t.clientX, t.clientY); clk(t.clientX, t.clientY) }, { passive: true });
+        card.addEventListener('touchmove', e => { const t = e.changedTouches[0]; mv(t.clientX, t.clientY) }, { passive: true });
+        card.addEventListener('touchend', lv, { passive: true });
       });
     }
 
-    // =============================================================
-    // 14. NAVEGACIÓN SUAVE (smooth scroll)
-    // =============================================================
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function(e) {
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          e.preventDefault();
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-      });
-    });
-
-    // =============================================================
-    // 15. INICIALIZACIÓN
-    // =============================================================
-    document.addEventListener('DOMContentLoaded', () => {
-      renderProducts();
-      updateCartUI();
-      initScrollReveal();
-      initNavbar();
-      // Delay para calcular bien el carrusel
-      setTimeout(updateCarousel, 100);
-    });
+    document.addEventListener('DOMContentLoaded', () => { renderProducts(); updateCartUI(); initScrollReveal(); initNavbar(); initPremiumEffects(); setTimeout(updateCarousel, 100) });
   </script>
-
 </body>
 </html>
